@@ -5,11 +5,11 @@ TUNIX Lisp is a new brand of lightweight Lisp, sparked by the idea of having a u
 
 Currently it is under heavy development, running on Commodore 8-bit machines and POSIX-compliant operating systems (Linux, Mac, Windows included).  You can [download a binary release here](https://github.com/SvenMichaelKlose/tunix/releases) containing working Commodore versions and a Linux binary.
 
-To run TUNIX Lisp on a Commodore 8-bit machine, a SD card reader is required due to the size of the environment. If you are using the [VICE emulator](https://github.com/SvenMichaelKlose/tunix/releases), use the virtual filesystem feature.
+To run TUNIX Lisp on a Commodore 8-bit machine, an SD card reader is required due to its overall size. If you are using the [VICE emulator](https://github.com/SvenMichaelKlose/tunix/releases), use the virtual filesystem feature.
 
 # Using TUNIX Lisp in VICE
 
-I'll use the Commodore plus/4 version here as it's got just enough heap available to write more than experimental code, and I'm assuming that you've downloaded the latest release.  When unpacking, a directory called "tunix" will appear, containing subdirectories for the available target machines.  Simply step into one of those and fire up an emulator, or copy the files onto SD card (or whatever else that is required to run it on a native machine).  As state, we'll take Easy Road with VICE.  Here's how to get it to light up (on a unixoid shell:
+I'll use the Commodore plus/4 version here as it's got just enough free memory to write more than just experimental code, and I'm assuming that you've downloaded the latest release.  When unpacking, a directory called "tunix" will appear, containing subdirectories for the available target machines.  Simply step into one of those and fire up an emulator, or copy the files onto an SD card (or whatever else that is required to run it on a native machine).  As stated before, I'll take Easy Road with VICE on Linux.  Here's how to get it to light up:
 
 ~~~sh
 unzip tunix.v<whateverTheLatest>.zip
@@ -19,7 +19,7 @@ xplus4 -autostartprgmode 0 -moncommands lisp.lbl lisp
 
 "-autostartprgmode 0" tells VICE to enable the virtual filesystem, so programs can access the current directory and subdirectories where VICE has been started.  Those files are free as birds and can be messed around with relentlessly.  "-moncommands lisp.lbl" will load the original program symbols for the VICE monitor, so you might be able to [help out](https://github.com/SvenMichaelKlose/tunix/issues) with a hint or two should the program crash, so it can be fixed with less guesses of what might have gone wrong.
 
-# Booting TUNIX Lisp
+# Booting it
 
 The first time the program is started, essential functions are loaded and an image of the environment is created, so next time you start TUNIX Lisp, it'll boot up faster.
 
@@ -27,7 +27,7 @@ The first time the program is started, essential functions are loaded and an ima
 **TUNIX Lisp starting the first time**
 
 ![Screenshot from 2024-09-26 17-44-46](https://github.com/user-attachments/assets/9f8e6799-95aa-490c-8bbf-679a6e004a87)
-**TUNIX Lisp done with creating the boot image**
+**TUNIX Lisp done with creating the boot image, welcoming you with a "Ready." prompt**
 
 ![Screenshot from 2024-09-26 18-09-15](https://github.com/user-attachments/assets/189ee1d8-379b-4a81-aac7-bab2e9020d99)
 **Starting it with the boot image already available**
