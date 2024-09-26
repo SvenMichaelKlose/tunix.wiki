@@ -29,6 +29,9 @@ The first time the program is started, essential functions are loaded and an ima
 ![Screenshot from 2024-09-26 17-44-46](https://github.com/user-attachments/assets/9f8e6799-95aa-490c-8bbf-679a6e004a87)
 **TUNIX Lisp done with creating the boot image**
 
+![Screenshot from 2024-09-26 18-09-15](https://github.com/user-attachments/assets/189ee1d8-379b-4a81-aac7-bab2e9020d99)
+**Starting it with the boot image already available**
+
 All that is lodged in that image is a macroexpander and an autoloader.  If a procedure (function, macro, etc.) is missing, the autoloader will try to load a file carrying the name of the missing procedure and the suffix ".lsp" appended.  You'd miss it rather quickly.  Let's call function LS to display the file names of the current directory.  As it's not been loaded already there's a little bit of a surprise:
 
 ![Screenshot from 2024-09-26 17-50-16](https://github.com/user-attachments/assets/c3ff4b5e-3a32-420e-824b-30c7a3c4b260)
