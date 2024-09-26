@@ -32,23 +32,24 @@ The first time the program is started, essential functions are loaded and an ima
 ![Screenshot from 2024-09-26 18-09-15](https://github.com/user-attachments/assets/189ee1d8-379b-4a81-aac7-bab2e9020d99)
 **Starting it with the boot image already available**
 
-All that is lodged in that image is a macroexpander and an autoloader.  If a procedure (function, macro, etc.) is missing, the autoloader will try to load a file carrying the name of the missing procedure and the suffix ".lsp" appended.  You'd miss it rather quickly.  Let's call function LS to display the file names of the current directory.  As it's not been loaded already there's a little bit of a surprise:
+# Calling a function
+
+All that is lodged in that image is a macroexpander and an autoloader.  If a procedure (function, macro, etc.) is missing, the autoloader will try to load a file carrying the name of the missing procedure and the suffix ".lsp" appended.  You'd miss it rather quickly.
+Let's call function LS to display the file names of the current directory.  The syntax is "(ls)" - a list with the function name as its sole element.  Because it's not been loaded already there's a little bit of a surprise:
 
 ![Screenshot from 2024-09-26 17-50-16](https://github.com/user-attachments/assets/c3ff4b5e-3a32-420e-824b-30c7a3c4b260)
 **Loading missing function LS and its dependencies automagically**
 
-As promised, the autoloader grabs "ls.lsp", the name of the function plus the ".lsp" suffix, and tries to execute it, only to find more undefined procedures.  Macros are something you'll love a lot, but you'll probably won't be able to decide what to love most about Lisp once you got the hang of it.
+As promised, the autoloader grabs "ls.lsp", the name of the function plus the ".lsp" suffix, and tries to execute it, only to find more undefined procedures.  LS finally prints the file names along with their size in blocks and their file type.
 
 You can also watch the functions and variables already in the system by peeking into the value of symbol \*UNIVERSE\*:
 
 ![Screenshot from 2024-09-26 17-57-30](https://github.com/user-attachments/assets/813a167f-3da3-46ab-b305-6f9b3055342d)
 **Loaded functions (including our requested LS and built-ins)**
 
-Macros are on a separate list attached to symbol \*MACROS\* - thing is that it not only contains the names of the macros.  Each element is a list starting with the macro name, followed by the macro code.  So we filter out just the first elements (the macro names) using CARLIST:
+Macros are on a separate list attached to symbol \*MACROS\* - thing is that it not only contains the names of the macros.  Each element is a list starting with the macro name, followed by the macro code.  We filter out just the first elements (the macro names) using CARLIST in order to not get overwhelmed by the tree of lists:
 
 ![Screenshot from 2024-09-26 18-00-47](https://github.com/user-attachments/assets/16a7d113-024a-473b-8436-b4211bbf16f6)
 **Listing available macros**
 
 By the way: There's a procedure reference in the [TUNIX Lisp manual](https://github.com/SvenMichaelKlose/tunix/blob/main/src/bin/lisp/doc/manual.md).
-
-To be continued...
