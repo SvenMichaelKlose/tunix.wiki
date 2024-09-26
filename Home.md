@@ -49,6 +49,6 @@ Macros are on a separate list attached to symbol \*MACROS\* - thing is that it n
 ![Screenshot from 2024-09-26 18-00-47](https://github.com/user-attachments/assets/16a7d113-024a-473b-8436-b4211bbf16f6)
 **Listing available macros**
 
-By the way: There's a procedure reference in the [TUNIX Lisp manual](https://github.com/SvenMichaelKlose/tunix/blob/main/src/bin/lisp/doc/manual.md)
+By the way: There's a procedure reference in the [TUNIX Lisp manual](https://github.com/SvenMichaelKlose/tunix/blob/main/src/bin/lisp/doc/manual.md).
 
 To be continued...
