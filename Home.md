@@ -1,11 +1,15 @@
 TUNIX Wiki
 ==========
 
-TUNIX Lisp is a new brand of lightweight Lisp, sparked by the idea of having a usable Lisp on 8-bit machines, because Lisp is the most powerful and expressive general-purpose programming language.  It is also very simple, and easy to learn.
+TUNIX Lisp is a new brand of lightweight Lisp, sparked by the idea of having a usable Lisp on 8-bit machines, as Lisp is the most powerful and expressive general-purpose programming language.  It is also very simple and easy to learn.
 
-Currently it is under heavy development, running on Commodore 8-bit machines and POSIX-compliant operating systems (Linux, Mac, Windows included).  You can [download a binary release here](https://github.com/SvenMichaelKlose/tunix/releases) containing working Commodore versions and a Linux binary.
+Currently it is under heavy development, running on Commodore 8-bit machines and POSIX-compliant environments (Linux, Mac, Windows included).  You can [download a binary release here](https://github.com/SvenMichaelKlose/tunix/releases) containing working Commodore versions and a Linux binary.
 
 To run TUNIX Lisp on a Commodore 8-bit machine, an SD card reader is required due to its overall size. If you are using the [VICE emulator](https://github.com/SvenMichaelKlose/tunix/releases), use the virtual filesystem feature.
+
+# About this document
+
+This example session is setting the path for development: it's extended bit by bit with parts of the interpreter starting to work as desired. The goal is to have a crash-free and minimalistic user interface kids as well as professional developers can have fun with. Yes, Daddy, that box on the attic can serve your breed's education well. It's highly understandable should you want to help with that by contributing to this project. Unlike the Unix version of TUNIX Lisp, the 8-bit versions have some problems yet to be identified.
 
 # Using TUNIX Lisp in VICE
 
