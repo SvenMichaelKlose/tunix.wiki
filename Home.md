@@ -1,7 +1,7 @@
 TUNIX Wiki
 ==========
 
-TUNIX Lisp is a new brand of lightweight Lisp, sparked by the idea of having a usable Lisp on 8-bit machines, as Lisp is the most powerful and expressive general-purpose programming language.  It is also very simple and easy to learn.
+TUNIX Lisp is a new brand of lightweight Lisp, sparked by the idea of having a usable Lisp on 8-bit machines.
 
 Currently it is under heavy development, running on Commodore 8-bit machines and POSIX-compliant environments (Linux, Mac, Windows included).  You can [download a binary release here](https://github.com/SvenMichaelKlose/tunix/releases) containing working Commodore versions and a Linux binary.
 
